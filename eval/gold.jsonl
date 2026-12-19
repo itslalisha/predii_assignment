@@ -1,0 +1,20 @@
+{"query": "Torque for brake caliper flow bolt", "value": "35", "section": "206-0"}
+{"query": "Front brake caliper guide pin bolts torque", "value": "37", "section": "206-03"}
+{"query": "Rear brake caliper guide pin bolts torque", "value": "33", "section": "206-04"}
+{"query": "Tie-rod end jam nut torque", "value": "103", "section": "204-00"}
+{"query": "Lower ball joint nut torque", "value": "175", "section": "204-01"}
+{"query": "Halfshaft nut torque", "value": "40", "section": "204-01B"}
+{"query": "Shock absorber lower nut torque on SVT Raptor", "value": "550", "section": "204-01B"}
+{"query": "Rear driveshaft flange bolts torque", "value": "103", "section": "205-01"}
+{"query": "Brake master cylinder nuts torque", "value": "25", "section": "206-0"}
+{"query": "Parking brake control bolts torque", "value": "20", "section": "206-05"}
+{"query": "Valve stem to TPMS sensor screw torque", "value": "1.5", "section": "204-04"}
+{"query": "Minimum Traction-Lok breakaway torque", "value": "27", "section": "205-00"}
+{"query": "Differential housing cover bolts torque for the 8.8-inch rear axle", "value": "45", "section": "205-02A"}
+{"query": "Lower arm cam bolt nut torque for caster and camber adjustment", "value": "350", "section": "204-0"}
+{"query": "Front drive axle lubricant fill capacity", "value": "1.66", "section": "205-03"}
+{"query": "9.75-inch rear axle lubricant capacity with Traction-Lok", "value": "2.48", "section": "205-02B"}
+{"query": "8.8-inch rear axle lubricant fill capacity", "value": "2.84", "section": "205-02A"}
+{"query": "Part number of the brake fluid", "value": "PM-1-C", "section": "206-0"}
+{"query": "Front brake disc minimum thickness", "value": "32", "section": "206-0"}
+{"query": "Drive pinion flange runout", "value": "0.25", "section": "205-00"}

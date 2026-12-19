@@ -1,0 +1,12 @@
+# one query per line; lines starting with # are ignored
+Torque for brake caliper bolts
+Tie-rod end jam nut torque
+Lower ball joint nut torque
+Shock absorber lower nut torque on SVT Raptor
+Rear driveshaft flange bolts torque
+Brake master cylinder nuts torque
+Front drive axle lubricant fill capacity
+9.75-inch rear axle lubricant capacity
+Part number of the brake fluid
+Front brake disc minimum thickness
+Drive pinion flange runout

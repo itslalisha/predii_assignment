@@ -1,0 +1,829 @@
+[
+  {
+    "query": "Torque for brake caliper bolts",
+    "component": "Brake caliper flow bolt",
+    "spec_type": "Torque",
+    "value": "35",
+    "unit": "Nm",
+    "secondary_value": "26",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "206-04 Rear Disc Brake",
+    "pages": [
+      652,
+      653
+    ]
+  },
+  {
+    "query": "Torque for brake caliper bolts",
+    "component": "Brake caliper guide pin bolts",
+    "spec_type": "Torque",
+    "value": "33",
+    "unit": "Nm",
+    "secondary_value": "24",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "206-04 Rear Disc Brake",
+    "pages": [
+      652,
+      653
+    ]
+  },
+  {
+    "query": "Torque for brake caliper bolts",
+    "component": "Brake caliper support bracket bolts",
+    "spec_type": "Torque",
+    "value": "150",
+    "unit": "Nm",
+    "secondary_value": "111",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "206-04 Rear Disc Brake",
+    "pages": [
+      652,
+      653
+    ]
+  },
+  {
+    "query": "Torque for brake caliper bolts",
+    "component": "Brake caliper anchor plate bolts",
+    "spec_type": "Torque",
+    "value": "250",
+    "unit": "Nm",
+    "secondary_value": "184",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "206-03 Front Disc Brake",
+    "pages": [
+      636,
+      637
+    ]
+  },
+  {
+    "query": "Torque for brake caliper bolts",
+    "component": "Brake caliper flow bolt",
+    "spec_type": "Torque",
+    "value": "35",
+    "unit": "Nm",
+    "secondary_value": "26",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "206-03 Front Disc Brake",
+    "pages": [
+      636,
+      637
+    ]
+  },
+  {
+    "query": "Torque for brake caliper bolts",
+    "component": "Brake caliper guide pin bolts",
+    "spec_type": "Torque",
+    "value": "37",
+    "unit": "Nm",
+    "secondary_value": "27",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "206-03 Front Disc Brake",
+    "pages": [
+      636,
+      637
+    ]
+  },
+  {
+    "query": "Torque for brake caliper bolts",
+    "component": "Brake caliper bleeder screw",
+    "spec_type": "Torque",
+    "value": "10",
+    "unit": "Nm",
+    "secondary_value": "89",
+    "secondary_unit": "lb-in",
+    "notes": null,
+    "section": "206-04 Rear Disc Brake",
+    "pages": [
+      652,
+      653
+    ]
+  },
+  {
+    "query": "Torque for brake caliper bolts",
+    "component": "Brake caliper bleed screw",
+    "spec_type": "Torque",
+    "value": "10",
+    "unit": "Nm",
+    "secondary_value": "89",
+    "secondary_unit": "lb-in",
+    "notes": null,
+    "section": "206-00 Brake System — General Information",
+    "pages": [
+      599,
+      600
+    ]
+  },
+  {
+    "query": "Tie-rod end jam nut torque",
+    "component": "tie-rod end jam nut(s)",
+    "spec_type": "Torque",
+    "value": "103",
+    "unit": "Nm",
+    "secondary_value": "76",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "204-00 Suspension System — General Information",
+    "pages": [
+      21,
+      22,
+      23
+    ]
+  },
+  {
+    "query": "Tie-rod end jam nut torque",
+    "component": "Tie-rod end nut",
+    "spec_type": "Torque",
+    "value": "115",
+    "unit": "Nm",
+    "secondary_value": "85",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "204-01A Front Suspension — Rear Wheel Drive (RWD)",
+    "pages": [
+      24
+    ]
+  },
+  {
+    "query": "Tie-rod end jam nut torque",
+    "component": "tie-rod end nut",
+    "spec_type": "Torque",
+    "value": "115",
+    "unit": "Nm",
+    "secondary_value": "85",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "205-04 Front Drive Halfshafts",
+    "pages": [
+      583,
+      584,
+      585,
+      586,
+      587
+    ]
+  },
+  {
+    "query": "Lower ball joint nut torque",
+    "component": "Lower ball joint nut",
+    "spec_type": "Torque",
+    "value": "175",
+    "unit": "Nm",
+    "secondary_value": "129",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "204-01A Front Suspension — Rear Wheel Drive (RWD)",
+    "pages": [
+      24
+    ]
+  },
+  {
+    "query": "Lower ball joint nut torque",
+    "component": "Lower ball joint nut",
+    "spec_type": "Torque",
+    "value": "175",
+    "unit": "Nm",
+    "secondary_value": "129",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "204-01B Front Suspension — Four Wheel Drive (4WD)",
+    "pages": [
+      59,
+      60
+    ]
+  },
+  {
+    "query": "Lower ball joint nut torque",
+    "component": "Upper ball joint nut",
+    "spec_type": "Torque",
+    "value": "115",
+    "unit": "Nm",
+    "secondary_value": "85",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "204-01A Front Suspension — Rear Wheel Drive (RWD)",
+    "pages": [
+      24
+    ]
+  },
+  {
+    "query": "Lower ball joint nut torque",
+    "component": "Upper ball joint nut",
+    "spec_type": "Torque",
+    "value": "115",
+    "unit": "Nm",
+    "secondary_value": "85",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "204-01B Front Suspension — Four Wheel Drive (4WD)",
+    "pages": [
+      59,
+      60
+    ]
+  },
+  {
+    "query": "Shock absorber lower nut torque on SVT Raptor",
+    "component": "Shock absorber lower nut (SVT Raptor)",
+    "spec_type": "Torque",
+    "value": "550",
+    "unit": "Nm",
+    "secondary_value": "406",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "204-01B Front Suspension — Four Wheel Drive (4WD)",
+    "pages": [
+      59,
+      60
+    ]
+  },
+  {
+    "query": "Shock absorber lower nut torque on SVT Raptor",
+    "component": "Shock absorber shield bolts (SVT Raptor)",
+    "spec_type": "Torque",
+    "value": "4",
+    "unit": "Nm",
+    "secondary_value": "35",
+    "secondary_unit": "lb-in",
+    "notes": null,
+    "section": "204-02 Rear Suspension",
+    "pages": [
+      128
+    ]
+  },
+  {
+    "query": "Rear driveshaft flange bolts torque",
+    "component": "Rear driveshaft flange bolts",
+    "spec_type": "Torque",
+    "value": "103",
+    "unit": "Nm",
+    "secondary_value": "76",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "205-01 Driveshaft",
+    "pages": [
+      234
+    ]
+  },
+  {
+    "query": "Rear driveshaft flange bolts torque",
+    "component": "Front driveshaft flange-to-pinion flange bolts",
+    "spec_type": "Torque",
+    "value": "55",
+    "unit": "Nm",
+    "secondary_value": "41",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "205-01 Driveshaft",
+    "pages": [
+      234
+    ]
+  },
+  {
+    "query": "Rear driveshaft flange bolts torque",
+    "component": "Front driveshaft flange-to-transfer case flange bolts",
+    "spec_type": "Torque",
+    "value": "55",
+    "unit": "Nm",
+    "secondary_value": "41",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "205-01 Driveshaft",
+    "pages": [
+      234
+    ]
+  },
+  {
+    "query": "Rear driveshaft flange bolts torque",
+    "component": "Rear driveshaft center bearing bolts",
+    "spec_type": "Torque",
+    "value": "48",
+    "unit": "Nm",
+    "secondary_value": "35",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "205-01 Driveshaft",
+    "pages": [
+      234
+    ]
+  },
+  {
+    "query": "Rear driveshaft flange bolts torque",
+    "component": "bolts",
+    "spec_type": "Torque",
+    "value": "103",
+    "unit": "Nm",
+    "secondary_value": "76",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "205-01 Driveshaft",
+    "pages": [
+      248,
+      249,
+      250
+    ]
+  },
+  {
+    "query": "Brake master cylinder nuts torque",
+    "component": "Brake master cylinder nuts",
+    "spec_type": "Torque",
+    "value": "25",
+    "unit": "Nm",
+    "secondary_value": "18",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "206-06 Hydraulic Brake Actuation",
+    "pages": [
+      696
+    ]
+  },
+  {
+    "query": "Brake master cylinder nuts torque",
+    "component": "Brake master cylinder nuts",
+    "spec_type": "Torque",
+    "value": "25",
+    "unit": "Nm",
+    "secondary_value": "18",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "206-07 Power Brake Actuation",
+    "pages": [
+      734
+    ]
+  },
+  {
+    "query": "Brake master cylinder nuts torque",
+    "component": "Master cylinder primary brake tube-to- HCU fitting",
+    "spec_type": "Torque",
+    "value": "28",
+    "unit": "Nm",
+    "secondary_value": "21",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "206-09 Anti-Lock Brake System (ABS) and Stability Control",
+    "pages": [
+      747
+    ]
+  },
+  {
+    "query": "Brake master cylinder nuts torque",
+    "component": "Master cylinder secondary brake tube-to- HCU fitting",
+    "spec_type": "Torque",
+    "value": "20",
+    "unit": "Nm",
+    "secondary_value": "177",
+    "secondary_unit": "lb-in",
+    "notes": null,
+    "section": "206-09 Anti-Lock Brake System (ABS) and Stability Control",
+    "pages": [
+      747
+    ]
+  },
+  {
+    "query": "Brake master cylinder nuts torque",
+    "component": "Master cylinder primary brake tube fittings",
+    "spec_type": "Torque",
+    "value": "28",
+    "unit": "Nm",
+    "secondary_value": "21",
+    "secondary_unit": "lb-ft",
+    "notes": null,
+    "section": "206-00 Brake System — General Information",
+    "pages": [
+      599,
+      600
+    ]
+  },
+  {
+    "query": "Brake master cylinder nuts torque",
+    "component": "Master cylinder secondary brake tube fitting",
+    "spec_type": "Torque",
+    "value": "20",
+    "unit": "Nm",
+    "secondary_value": "177",
+    "secondary_unit": "lb-in",
+    "notes": null,
+    "section": "206-00 Brake System — General Information",
+    "pages": [
+      599,
+      600
+    ]
+  },
+  {
+    "query": "Brake master cylinder nuts torque",
+    "component": "secondary brake tube fitting",
+    "spec_type": "Torque",
+    "value": "20",
+    "unit": "Nm",
+    "secondary_value": "177",
+    "secondary_unit": "lb-in",
+    "notes": null,
+    "section": "206-06 Hydraulic Brake Actuation",
+    "pages": [
+      725,
+      726,
+      727,
+      728
+    ]
+  },
+  {
+    "query": "Front drive axle lubricant fill capacity",
+    "component": "Motorcraft® SAE 80W-90 Premium Rear Axle Lubricant",
+    "spec_type": "Fill Capacity",
+    "value": "1.66",
+    "unit": "L",
+    "secondary_value": "3.5",
+    "secondary_unit": "pt",
+    "notes": null,
+    "section": "205-03 Front Drive Axle/Differential",
+    "pages": [
+      449,
+      450
+    ]
+  },
+  {
+    "query": "Front drive axle lubricant fill capacity",
+    "component": "Additive Friction Modifier",
+    "spec_type": "Fill Capacity",
+    "value": "118",
+    "unit": "ml",
+    "secondary_value": "4",
+    "secondary_unit": "oz",
+    "notes": "to be installed before axle lubricant — Not to be used with Electronic",
+    "section": "205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear",
+    "pages": [
+      340,
+      341,
+      342
+    ]
+  },
+  {
+    "query": "Front drive axle lubricant fill capacity",
+    "component": "Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant",
+    "spec_type": "Fill Capacity",
+    "value": "2.84",
+    "unit": "L",
+    "secondary_value": "6.0",
+    "secondary_unit": "pt",
+    "notes": "ELD only",
+    "section": "205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear",
+    "pages": [
+      340,
+      341,
+      342
+    ]
+  },
+  {
+    "query": "Front drive axle lubricant fill capacity",
+    "component": "Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant",
+    "spec_type": "Fill Capacity",
+    "value": "2.60",
+    "unit": "L",
+    "secondary_value": "5.5",
+    "secondary_unit": "pt",
+    "notes": "Non Traction-Lok equipped",
+    "section": "205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear",
+    "pages": [
+      340,
+      341,
+      342
+    ]
+  },
+  {
+    "query": "Front drive axle lubricant fill capacity",
+    "component": "Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant",
+    "spec_type": "Fill Capacity",
+    "value": "2.48",
+    "unit": "L",
+    "secondary_value": "5.25",
+    "secondary_unit": "pt",
+    "notes": "Traction-Lok equipped",
+    "section": "205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear",
+    "pages": [
+      340,
+      341,
+      342
+    ]
+  },
+  {
+    "query": "Front drive axle lubricant fill capacity",
+    "component": "Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant",
+    "spec_type": "Fill Capacity",
+    "value": "2.84",
+    "unit": "L",
+    "secondary_value": "6.0",
+    "secondary_unit": "pt",
+    "notes": "to the bottom of the filler hole",
+    "section": "205-02A Rear Drive Axle/Differential — Ford 8.8-Inch Ring Gear",
+    "pages": [
+      258,
+      259,
+      260
+    ]
+  },
+  {
+    "query": "9.75-inch rear axle lubricant capacity",
+    "component": "Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant",
+    "spec_type": "Fill Capacity",
+    "value": "2.84",
+    "unit": "L",
+    "secondary_value": "6.0",
+    "secondary_unit": "pt",
+    "notes": "ELD only",
+    "section": "205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear",
+    "pages": [
+      340,
+      341,
+      342
+    ]
+  },
+  {
+    "query": "9.75-inch rear axle lubricant capacity",
+    "component": "Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant",
+    "spec_type": "Fill Capacity",
+    "value": "2.60",
+    "unit": "L",
+    "secondary_value": "5.5",
+    "secondary_unit": "pt",
+    "notes": "Non Traction-Lok equipped",
+    "section": "205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear",
+    "pages": [
+      340,
+      341,
+      342
+    ]
+  },
+  {
+    "query": "9.75-inch rear axle lubricant capacity",
+    "component": "Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant",
+    "spec_type": "Fill Capacity",
+    "value": "2.48",
+    "unit": "L",
+    "secondary_value": "5.25",
+    "secondary_unit": "pt",
+    "notes": "Traction-Lok equipped",
+    "section": "205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear",
+    "pages": [
+      340,
+      341,
+      342
+    ]
+  },
+  {
+    "query": "9.75-inch rear axle lubricant capacity",
+    "component": "Additive Friction Modifier",
+    "spec_type": "Fill Capacity",
+    "value": "118",
+    "unit": "ml",
+    "secondary_value": "4",
+    "secondary_unit": "oz",
+    "notes": "to be installed before axle lubricant — Not to be used with Electronic",
+    "section": "205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear",
+    "pages": [
+      340,
+      341,
+      342
+    ]
+  },
+  {
+    "query": "Part number of the brake fluid",
+    "component": "Motorcraft® High Performance DOT 3 Motor Vehicle Brake Fluid (US)",
+    "spec_type": "Part Number",
+    "value": "PM-1-C",
+    "unit": "",
+    "secondary_value": null,
+    "secondary_unit": null,
+    "notes": null,
+    "section": "206-04 Rear Disc Brake",
+    "pages": [
+      652,
+      653
+    ]
+  },
+  {
+    "query": "Part number of the brake fluid",
+    "component": "Motorcraft® High Performance DOT 3 Motor Vehicle Brake Fluid (Canada)",
+    "spec_type": "Part Number",
+    "value": "CPM-1-C",
+    "unit": "",
+    "secondary_value": null,
+    "secondary_unit": null,
+    "notes": null,
+    "section": "206-04 Rear Disc Brake",
+    "pages": [
+      652,
+      653
+    ]
+  },
+  {
+    "query": "Part number of the brake fluid",
+    "component": "Motorcraft® Brake Fluid - Heavy Duty DOT 3 (US)",
+    "spec_type": "Part Number",
+    "value": "PM-1-C",
+    "unit": "",
+    "secondary_value": null,
+    "secondary_unit": null,
+    "notes": null,
+    "section": "206-06 Hydraulic Brake Actuation",
+    "pages": [
+      696
+    ]
+  },
+  {
+    "query": "Part number of the brake fluid",
+    "component": "Motorcraft® Brake Fluid - Heavy Duty DOT 3 (Canada)",
+    "spec_type": "Part Number",
+    "value": "CPM-1-C",
+    "unit": "",
+    "secondary_value": null,
+    "secondary_unit": null,
+    "notes": null,
+    "section": "206-06 Hydraulic Brake Actuation",
+    "pages": [
+      696
+    ]
+  },
+  {
+    "query": "Part number of the brake fluid",
+    "component": "High Performance DOT 3 Motor Vehicle Brake Fluid",
+    "spec_type": "Part Number",
+    "value": "PM-1-C (US); CPM-1-C (Canada)",
+    "unit": "",
+    "secondary_value": null,
+    "secondary_unit": null,
+    "notes": null,
+    "section": "206-04 Rear Disc Brake",
+    "pages": [
+      652,
+      653
+    ]
+  },
+  {
+    "query": "Part number of the brake fluid",
+    "component": "High Performance DOT 3 Motor Vehicle Brake Fluid",
+    "spec_type": "Part Number",
+    "value": "PM-1-C (US); CPM-1-C (Canada)",
+    "unit": "",
+    "secondary_value": null,
+    "secondary_unit": null,
+    "notes": null,
+    "section": "206-03 Front Disc Brake",
+    "pages": [
+      636,
+      637
+    ]
+  },
+  {
+    "query": "Part number of the brake fluid",
+    "component": "High Performance DOT 3 Motor Vehicle Brake Fluid",
+    "spec_type": "Part Number",
+    "value": "PM-1-C (US); CPM-1-C (Canada)",
+    "unit": "",
+    "secondary_value": null,
+    "secondary_unit": null,
+    "notes": null,
+    "section": "206-09 Anti-Lock Brake System (ABS) and Stability Control",
+    "pages": [
+      747
+    ]
+  },
+  {
+    "query": "Front brake disc minimum thickness",
+    "component": "Front brake disc minimum thickness",
+    "spec_type": "Thickness",
+    "value": "32",
+    "unit": "mm",
+    "secondary_value": "1.259",
+    "secondary_unit": "in",
+    "notes": null,
+    "section": "206-00 Brake System — General Information",
+    "pages": [
+      599,
+      600
+    ]
+  },
+  {
+    "query": "Front brake disc minimum thickness",
+    "component": "Brake disc minimum thickness",
+    "spec_type": "Thickness",
+    "value": "32",
+    "unit": "mm",
+    "secondary_value": "1.259",
+    "secondary_unit": "in",
+    "notes": null,
+    "section": "206-03 Front Disc Brake",
+    "pages": [
+      636,
+      637
+    ]
+  },
+  {
+    "query": "Front brake disc minimum thickness",
+    "component": "Rear brake disc minimum thickness",
+    "spec_type": "Thickness",
+    "value": "23.0",
+    "unit": "mm",
+    "secondary_value": "0.906",
+    "secondary_unit": "in",
+    "notes": null,
+    "section": "206-00 Brake System — General Information",
+    "pages": [
+      599,
+      600
+    ]
+  },
+  {
+    "query": "Front brake disc minimum thickness",
+    "component": "Brake disc minimum thickness",
+    "spec_type": "Thickness",
+    "value": "23.0",
+    "unit": "mm",
+    "secondary_value": "0.906",
+    "secondary_unit": "in",
+    "notes": null,
+    "section": "206-04 Rear Disc Brake",
+    "pages": [
+      652,
+      653
+    ]
+  },
+  {
+    "query": "Front brake disc minimum thickness",
+    "component": "Brake pad minimum thickness",
+    "spec_type": "Thickness",
+    "value": "3.0",
+    "unit": "mm",
+    "secondary_value": "0.118",
+    "secondary_unit": "in",
+    "notes": null,
+    "section": "206-03 Front Disc Brake",
+    "pages": [
+      636,
+      637
+    ]
+  },
+  {
+    "query": "Front brake disc minimum thickness",
+    "component": "Brake pad minimum thickness",
+    "spec_type": "Thickness",
+    "value": "3.0",
+    "unit": "mm",
+    "secondary_value": "0.118",
+    "secondary_unit": "in",
+    "notes": null,
+    "section": "206-04 Rear Disc Brake",
+    "pages": [
+      652,
+      653
+    ]
+  },
+  {
+    "query": "Drive pinion flange runout",
+    "component": "Drive pinion flange runout",
+    "spec_type": "Runout",
+    "value": "0.25",
+    "unit": "mm",
+    "secondary_value": "0.010",
+    "secondary_unit": "in",
+    "notes": null,
+    "section": "205-00 Driveline System — General Information",
+    "pages": [
+      199
+    ]
+  },
+  {
+    "query": "Drive pinion flange runout",
+    "component": "Maximum differential case flange ring gear runout",
+    "spec_type": "Runout",
+    "value": "0.076",
+    "unit": "mm",
+    "secondary_value": "0.003",
+    "secondary_unit": "in",
+    "notes": null,
+    "section": "205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear",
+    "pages": [
+      340,
+      341,
+      342
+    ]
+  },
+  {
+    "query": "Drive pinion flange runout",
+    "component": "Maximum axle shaft flange runout",
+    "spec_type": "Runout",
+    "value": "0.279",
+    "unit": "mm",
+    "secondary_value": "0.011",
+    "secondary_unit": "in",
+    "notes": null,
+    "section": "205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear",
+    "pages": [
+      340,
+      341,
+      342
+    ]
+  }
+]

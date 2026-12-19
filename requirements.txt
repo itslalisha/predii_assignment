@@ -1,0 +1,19 @@
+# core pipeline
+pymupdf>=1.24          # PDF text extraction
+pypdf>=4.0             # fallback PDF reader
+rank-bm25>=0.2.2       # sparse retrieval
+sentence-transformers>=2.7   # dense embeddings (local, free)
+faiss-cpu>=1.8         # vector store
+numpy
+requests               # Ollama client
+
+# UI (bonus)
+streamlit>=1.35
+pandas
+
+# dev
+pytest
+
+# optional
+# transformers accelerate torch   -> `--backend hf` (e.g. on Google Colab)
+# pytesseract pillow               -> `--ocr` for scanned pages (+ tesseract binary)

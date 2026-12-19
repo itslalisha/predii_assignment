@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+index/
+index_ui/
+.pytest_cache/
+.ipynb_checkpoints/
+data/*.txt
+data/*.pdf

@@ -1,0 +1,56 @@
+query,component,spec_type,value,unit,secondary_value,secondary_unit,notes,section,pages
+Torque for brake caliper bolts,Brake caliper flow bolt,Torque,35,Nm,26,lb-ft,,206-04 Rear Disc Brake,652;653
+Torque for brake caliper bolts,Brake caliper guide pin bolts,Torque,33,Nm,24,lb-ft,,206-04 Rear Disc Brake,652;653
+Torque for brake caliper bolts,Brake caliper support bracket bolts,Torque,150,Nm,111,lb-ft,,206-04 Rear Disc Brake,652;653
+Torque for brake caliper bolts,Brake caliper anchor plate bolts,Torque,250,Nm,184,lb-ft,,206-03 Front Disc Brake,636;637
+Torque for brake caliper bolts,Brake caliper flow bolt,Torque,35,Nm,26,lb-ft,,206-03 Front Disc Brake,636;637
+Torque for brake caliper bolts,Brake caliper guide pin bolts,Torque,37,Nm,27,lb-ft,,206-03 Front Disc Brake,636;637
+Torque for brake caliper bolts,Brake caliper bleeder screw,Torque,10,Nm,89,lb-in,,206-04 Rear Disc Brake,652;653
+Torque for brake caliper bolts,Brake caliper bleed screw,Torque,10,Nm,89,lb-in,,206-00 Brake System — General Information,599;600
+Tie-rod end jam nut torque,tie-rod end jam nut(s),Torque,103,Nm,76,lb-ft,,204-00 Suspension System — General Information,21;22;23
+Tie-rod end jam nut torque,Tie-rod end nut,Torque,115,Nm,85,lb-ft,,204-01A Front Suspension — Rear Wheel Drive (RWD),24
+Tie-rod end jam nut torque,tie-rod end nut,Torque,115,Nm,85,lb-ft,,205-04 Front Drive Halfshafts,583;584;585;586;587
+Lower ball joint nut torque,Lower ball joint nut,Torque,175,Nm,129,lb-ft,,204-01A Front Suspension — Rear Wheel Drive (RWD),24
+Lower ball joint nut torque,Lower ball joint nut,Torque,175,Nm,129,lb-ft,,204-01B Front Suspension — Four Wheel Drive (4WD),59;60
+Lower ball joint nut torque,Upper ball joint nut,Torque,115,Nm,85,lb-ft,,204-01A Front Suspension — Rear Wheel Drive (RWD),24
+Lower ball joint nut torque,Upper ball joint nut,Torque,115,Nm,85,lb-ft,,204-01B Front Suspension — Four Wheel Drive (4WD),59;60
+Shock absorber lower nut torque on SVT Raptor,Shock absorber lower nut (SVT Raptor),Torque,550,Nm,406,lb-ft,,204-01B Front Suspension — Four Wheel Drive (4WD),59;60
+Shock absorber lower nut torque on SVT Raptor,Shock absorber shield bolts (SVT Raptor),Torque,4,Nm,35,lb-in,,204-02 Rear Suspension,128
+Rear driveshaft flange bolts torque,Rear driveshaft flange bolts,Torque,103,Nm,76,lb-ft,,205-01 Driveshaft,234
+Rear driveshaft flange bolts torque,Front driveshaft flange-to-pinion flange bolts,Torque,55,Nm,41,lb-ft,,205-01 Driveshaft,234
+Rear driveshaft flange bolts torque,Front driveshaft flange-to-transfer case flange bolts,Torque,55,Nm,41,lb-ft,,205-01 Driveshaft,234
+Rear driveshaft flange bolts torque,Rear driveshaft center bearing bolts,Torque,48,Nm,35,lb-ft,,205-01 Driveshaft,234
+Rear driveshaft flange bolts torque,bolts,Torque,103,Nm,76,lb-ft,,205-01 Driveshaft,248;249;250
+Brake master cylinder nuts torque,Brake master cylinder nuts,Torque,25,Nm,18,lb-ft,,206-06 Hydraulic Brake Actuation,696
+Brake master cylinder nuts torque,Brake master cylinder nuts,Torque,25,Nm,18,lb-ft,,206-07 Power Brake Actuation,734
+Brake master cylinder nuts torque,Master cylinder primary brake tube-to- HCU fitting,Torque,28,Nm,21,lb-ft,,206-09 Anti-Lock Brake System (ABS) and Stability Control,747
+Brake master cylinder nuts torque,Master cylinder secondary brake tube-to- HCU fitting,Torque,20,Nm,177,lb-in,,206-09 Anti-Lock Brake System (ABS) and Stability Control,747
+Brake master cylinder nuts torque,Master cylinder primary brake tube fittings,Torque,28,Nm,21,lb-ft,,206-00 Brake System — General Information,599;600
+Brake master cylinder nuts torque,Master cylinder secondary brake tube fitting,Torque,20,Nm,177,lb-in,,206-00 Brake System — General Information,599;600
+Brake master cylinder nuts torque,secondary brake tube fitting,Torque,20,Nm,177,lb-in,,206-06 Hydraulic Brake Actuation,725;726;727;728
+Front drive axle lubricant fill capacity,Motorcraft® SAE 80W-90 Premium Rear Axle Lubricant,Fill Capacity,1.66,L,3.5,pt,,205-03 Front Drive Axle/Differential,449;450
+Front drive axle lubricant fill capacity,Additive Friction Modifier,Fill Capacity,118,ml,4,oz,to be installed before axle lubricant — Not to be used with Electronic,205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear,340;341;342
+Front drive axle lubricant fill capacity,Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant,Fill Capacity,2.84,L,6.0,pt,ELD only,205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear,340;341;342
+Front drive axle lubricant fill capacity,Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant,Fill Capacity,2.60,L,5.5,pt,Non Traction-Lok equipped,205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear,340;341;342
+Front drive axle lubricant fill capacity,Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant,Fill Capacity,2.48,L,5.25,pt,Traction-Lok equipped,205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear,340;341;342
+Front drive axle lubricant fill capacity,Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant,Fill Capacity,2.84,L,6.0,pt,to the bottom of the filler hole,205-02A Rear Drive Axle/Differential — Ford 8.8-Inch Ring Gear,258;259;260
+9.75-inch rear axle lubricant capacity,Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant,Fill Capacity,2.84,L,6.0,pt,ELD only,205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear,340;341;342
+9.75-inch rear axle lubricant capacity,Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant,Fill Capacity,2.60,L,5.5,pt,Non Traction-Lok equipped,205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear,340;341;342
+9.75-inch rear axle lubricant capacity,Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant,Fill Capacity,2.48,L,5.25,pt,Traction-Lok equipped,205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear,340;341;342
+9.75-inch rear axle lubricant capacity,Additive Friction Modifier,Fill Capacity,118,ml,4,oz,to be installed before axle lubricant — Not to be used with Electronic,205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear,340;341;342
+Part number of the brake fluid,Motorcraft® High Performance DOT 3 Motor Vehicle Brake Fluid (US),Part Number,PM-1-C,,,,,206-04 Rear Disc Brake,652;653
+Part number of the brake fluid,Motorcraft® High Performance DOT 3 Motor Vehicle Brake Fluid (Canada),Part Number,CPM-1-C,,,,,206-04 Rear Disc Brake,652;653
+Part number of the brake fluid,Motorcraft® Brake Fluid - Heavy Duty DOT 3 (US),Part Number,PM-1-C,,,,,206-06 Hydraulic Brake Actuation,696
+Part number of the brake fluid,Motorcraft® Brake Fluid - Heavy Duty DOT 3 (Canada),Part Number,CPM-1-C,,,,,206-06 Hydraulic Brake Actuation,696
+Part number of the brake fluid,High Performance DOT 3 Motor Vehicle Brake Fluid,Part Number,PM-1-C (US); CPM-1-C (Canada),,,,,206-04 Rear Disc Brake,652;653
+Part number of the brake fluid,High Performance DOT 3 Motor Vehicle Brake Fluid,Part Number,PM-1-C (US); CPM-1-C (Canada),,,,,206-03 Front Disc Brake,636;637
+Part number of the brake fluid,High Performance DOT 3 Motor Vehicle Brake Fluid,Part Number,PM-1-C (US); CPM-1-C (Canada),,,,,206-09 Anti-Lock Brake System (ABS) and Stability Control,747
+Front brake disc minimum thickness,Front brake disc minimum thickness,Thickness,32,mm,1.259,in,,206-00 Brake System — General Information,599;600
+Front brake disc minimum thickness,Brake disc minimum thickness,Thickness,32,mm,1.259,in,,206-03 Front Disc Brake,636;637
+Front brake disc minimum thickness,Rear brake disc minimum thickness,Thickness,23.0,mm,0.906,in,,206-00 Brake System — General Information,599;600
+Front brake disc minimum thickness,Brake disc minimum thickness,Thickness,23.0,mm,0.906,in,,206-04 Rear Disc Brake,652;653
+Front brake disc minimum thickness,Brake pad minimum thickness,Thickness,3.0,mm,0.118,in,,206-03 Front Disc Brake,636;637
+Front brake disc minimum thickness,Brake pad minimum thickness,Thickness,3.0,mm,0.118,in,,206-04 Rear Disc Brake,652;653
+Drive pinion flange runout,Drive pinion flange runout,Runout,0.25,mm,0.010,in,,205-00 Driveline System — General Information,199
+Drive pinion flange runout,Maximum differential case flange ring gear runout,Runout,0.076,mm,0.003,in,,205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear,340;341;342
+Drive pinion flange runout,Maximum axle shaft flange runout,Runout,0.279,mm,0.011,in,,205-02B Rear Drive Axle/Differential — Ford 9.75-Inch Ring Gear,340;341;342
